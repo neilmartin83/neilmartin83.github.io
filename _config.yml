@@ -11,6 +11,8 @@ rss: Subscribe
 theme: minima
 minima:
   theme: auto
+sass:
+  quiet_deps: true
 plugins:
   - jekyll-feed
   - jekyll-gist
