@@ -1,6 +1,6 @@
 ---
 ---
-@import "minima";
+@use "minima" as *;
 
 .post-title a {
     font-size: 1.5rem;
